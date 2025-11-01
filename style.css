@@ -1,0 +1,220 @@
+    *{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+            text-transform: uppercase;
+            /* background-color: peru; */
+            
+           
+    }
+.f{
+    height: 10vh;
+    width: 100vw;
+    background-color: purple;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    color: white;
+}
+.main{
+    min-height: 90vh;
+    width: 100%;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+background-color: rgb(54, 48, 10);
+padding: 40px 0px;
+}
+.cont{
+  
+  
+   
+ height: auto;
+ background-color: white;
+ z-index: 1;
+ width: 40vw;
+ margin: auto;
+     box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+ padding: 10px;
+ border-radius: 20px;   
+ 
+  
+
+}
+.sec{
+    width: 100%;
+    height: 10vh;
+    background-color: wheat;
+    border-radius: 15px;
+    padding: 5px 0px;
+    /* border: 1px solid black; */
+    display: flex;
+justify-content: space-around;
+text-align: center;
+margin-top: 10px;
+}
+.his{
+    margin-top: 10px;
+border-bottom: 1px solid black;
+}
+.income{
+    
+    border-right: 1px solid black;
+}
+.income,.expense{
+    width: 50%;
+}
+.add{
+    font-size: 12px;
+    margin-top: 20px;
+    border-bottom: 1px solid black;
+}
+form{
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+}
+button{
+    background-color: purple;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    padding: 10px 0;
+    margin-top: 10px;
+}
+.box{
+    height: 8vh;
+   
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    margin-top: 10px;
+    display: flex;
+    padding: 10px;
+    justify-content: space-between;
+    align-items: center;
+      width: 100%;     
+ 
+}
+.box > button{
+    padding: 4px 8px;
+}
+.pehla{
+    overflow-wrap: break-word;
+}
+.visible{
+  display: none;
+}
+.pehla {
+    overflow-wrap: break-word;
+    word-break: break-word;
+    max-width: 70%; /* prevent span from stretching too far */
+    text-align: center;
+}
+.dosra{
+    text-align: center;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    max-width: 15%; /* prevent span from stretching too far */
+    
+}
+input{
+    padding: 15px 0px;
+    border-radius: 15px;
+    border: 1px solid gray;
+}
+input::placeholder{
+    padding: 5px;
+}
+/* Entire scrollbar */
+*::-webkit-scrollbar {
+    width: 10px;       /* vertical scrollbar width */
+    height: 10px;      /* horizontal scrollbar height */
+}
+
+/* Scrollbar track (background) */
+*::-webkit-scrollbar-track {
+    background: #f1f1f1;  /* light gray background */
+    border-radius: 10px;
+}
+
+/* Scrollbar thumb (the draggable part) */
+*::-webkit-scrollbar-thumb {
+    background: purple;    /* your theme color */
+    border-radius: 10px;
+}
+
+/* Thumb hover effect */
+*::-webkit-scrollbar-thumb:hover {
+    background: darkmagenta;
+}
+@media (max-width:1100px) {
+    .dosra{
+        max-width: 25%;
+    }
+}
+@media (max-width : 700px) {
+    .main{
+        width: 100%;
+       
+    }
+    .cont{
+        width: 70%;
+        /* min-height: 90vh; */
+    }
+    .f1{
+        font-size: 16px;
+    }
+    .f2{
+        font-size: 16px;
+    }
+    .sec{
+        display: grid;
+        grid-template-columns: 1fr;
+        height: auto;
+        text-align: center;
+        width: 100%;
+        padding: 15px;
+        gap: 10px;
+    }
+    .income{
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid gray;
+    }
+    .expense{
+        width: 100%;
+        border: none;
+    }
+    .add{
+        font-size: 13px;
+    }
+    .box,button{
+        font-size: 10px;
+    }
+    .pehla{
+        font-size: 10px;
+
+    }
+    .dosra{
+        font-size: 10px;
+        max-width: 25%;
+    }
+   input,form > button{
+    width: 100%;
+}
+input{
+
+    padding: 8px 0px;
+}
+   /* .i1::placeholder{
+    font-size: 8px;
+   } */
+   input::placeholder{
+    font-size: 8px;
+   }
+   .f > h1{
+    font-size: 20px;
+   }
+}
